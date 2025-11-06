@@ -1,0 +1,8 @@
+Video URL:
+https://mrog3150.github.io/player/?list=https://raw.githubusercontent.com/mrog3150/b2565bdd122e231b/refs/heads/master/github_master.m3u8
+
+Embed Code:
+<iframe src="https://mrog3150.github.io/player/?list=https://raw.githubusercontent.com/mrog3150/b2565bdd122e231b/refs/heads/master/github_master.m3u8" width="800" height="450" frameborder="0" allowfullscreen></iframe>
+
+Thumbnail URL:
+https://i.ibb.co/v4ctr3zM/Toonworld4all-Turning-Mecard-S01-E18-Training-Day-720p-x264-Dual-Audio-thumbnail.jpg
